@@ -1,4 +1,3 @@
-
 Analysis Ideas:
 * On Comparing Threat Intelligence Feeds - http://blogs.gartner.com/anton-chuvakin/2014/01/07/on-comparing-threat-intelligence-feeds/
 * Evaluating New Threat Data Feeds - http://www.verizonenterprise.com/security/blog/index.xml?postername=Stephen%20Brannon
