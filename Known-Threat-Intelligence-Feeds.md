@@ -9,9 +9,13 @@
 * BlocklistDe = http://www.blocklist.de/lists/ssh.txt
 * MalwareGroup = http://www.malwaregroup.com/ipaddresses
 * CIArmy = http://www.ciarmy.com/list/ci-badguys.txt
-* ET = http://rules.emergingthreats.net/blockrules/rbn-malvertisers-ips.txt
+* alienvault = https://reputation.alienvault.com/reputation.generic
+* dragonresearch1 = http://dragonresearchgroup.org/insight/sshpwauth.txt
+* dragonresearch2 = http://dragonresearchgroup.org/insight/vncprobe.txt
+* bruteforceblocker = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
+* dshield = https://isc.sans.edu/ipsascii.html
 
-### AlienVault Inbound Categories (add collection to Harvester-Inbound.cfg)
+### AlienVault Inbound Categories
 
 * AlienVault-ScanningHost
 * AlienVault-Spamming
@@ -23,7 +27,6 @@
 * zeus = https://zeustracker.abuse.ch/blocklist.php?download=ipblocklist
 * spyeye = https://spyeyetracker.abuse.ch/blocklist.php?download=ipblocklist
 * palevotracker = https://palevotracker.abuse.ch/blocklists.php?download=ipblocklist
-* malwaregroup = http://www.malwaregroup.com/ipaddresses/malicious
 * emergingthreats_rbn = http://rules.emergingthreats.net/blockrules/rbn-malvertisers-ips.txt
 * cryptolocker = https://blog.cisecurity.org/cis-cyber-alert/#
 * alienvault = http://reputation.alienvault.com/reputation.data
@@ -36,7 +39,6 @@
 * palevotracker = https://palevotracker.abuse.ch/blocklists.php?download=domainblocklist
 * zeus = https://zeustracker.abuse.ch/blocklist.php?download=baddomains
 * spyeye = https://spyeyetracker.abuse.ch/blocklist.php?download=domainblocklist
-* malwaregroup = http://www.malwaregroup.com/domains/malicious
 * malwaredomainlist1 = http://www.malwaredomainlist.com/hostslist/hosts.txt
 * malwaredomainlist2 = http://www.malwaredomainlist.com/updatescsv.php <-- still not parsing correctly
 * malcode = http://malc0de.com/rss/ <-- User-Agent issue?
@@ -69,14 +71,5 @@
 
 ## Still Under Investigation:
 
-* sans (INBOUND) = http://isc.sans.edu/ipsascii.html (The same as SANS DShield, i think)
-* alienvault (MUST add to INBOUND) = https://reputation.alienvault.com/reputation.generic
-* openbl (INBOUND) = https://www.openbl.org/lists/base.txt
-* blocklist (INBOUND) = http://www.blocklist.de/lists/ssh.txt
 * cleanmx (NEEDS XML PARSING) = http://support.clean-mx.de/clean-mx/xmlviruses.php
-* dragonresearch1 (INBOUND) = http://dragonresearchgroup.org/insight/sshpwauth.txt
-* dragonresearch2 (INBOUND) = http://dragonresearchgroup.org/insight/vncprobe.txt
-* openbl (INBOUND) = http://www.openbl.org/lists/date_all.txt
-* drulez (INBOUND) = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 * malwaredomains4 (IS NOT MALICIOUS) = http://mirror3.malwaredomains.com/files/url_shorteners.txt
-* mayhemiclabs (SAME DATA AS ABUSE.CH) = https://secure.mayhemiclabs.com/malhosts/malhosts.txt
