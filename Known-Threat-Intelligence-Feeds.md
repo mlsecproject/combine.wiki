@@ -5,7 +5,7 @@
 * MTCSRI = http://www.mtc.sri.com/live_data/attackers/
 * malcode = http://malc0de.com/bl/IP_Blacklist.txt <--- *does not seem to load through the script. User-Agent?*
 * Honeypot = http://www.projecthoneypot.org/list_of_ips.php
-* OpenBL = https://www.openbl.org/lists/base.txt
+* OpenBL = http://www.openbl.org/lists/base_30days.txt
 * BlocklistDe = http://www.blocklist.de/lists/ssh.txt
 * MalwareGroup = http://www.malwaregroup.com/ipaddresses
 * CIArmy = http://www.ciarmy.com/list/ci-badguys.txt
