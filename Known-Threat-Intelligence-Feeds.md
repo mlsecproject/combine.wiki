@@ -27,6 +27,8 @@
 * emergingthreats_rbn = http://rules.emergingthreats.net/blockrules/rbn-malvertisers-ips.txt
 * cryptolocker = https://blog.cisecurity.org/cis-cyber-alert/#
 * alienvault = http://reputation.alienvault.com/reputation.data
+* malwaredomainlist2 = http://www.malwaredomainlist.com/updatescsv.php
+* malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
 
 ### Domain
 
@@ -35,13 +37,10 @@
 * zeus = https://zeustracker.abuse.ch/blocklist.php?download=baddomains
 * spyeye = https://spyeyetracker.abuse.ch/blocklist.php?download=domainblocklist
 * malwaregroup = http://www.malwaregroup.com/domains/malicious
-* malwaredomainlist_hosts = http://www.malwaredomainlist.com/hostslist/hosts.txt
-* malwaredomainlist_updates = http://www.malwaredomainlist.com/updatescsv.php 
-* malcode = http://malc0de.com/rss/ <--- *does not seem to load through the script. User-Agent?*
-* malwaredomains1 = http://mirror1.malwaredomains.com/files/BOOT
+* malwaredomainlist1 = http://www.malwaredomainlist.com/hostslist/hosts.txt
+* malwaredomainlist2 = http://www.malwaredomainlist.com/updatescsv.php <-- still not parsing correctly
+* malcode = http://malc0de.com/rss/ <-- User-Agent issue?
 * malwaredomains2 = http://mirror3.malwaredomains.com/files/malwaredomains.zones
-* malwaredomains3 = http://www.malwaredomainlist.com/hostslist/hosts.txt
-* malwaredomains5 = http://mirror3.malwaredomains.com/files/immortal_domains.txt
 * malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
 
 ### Alienvault Outbound Categories
