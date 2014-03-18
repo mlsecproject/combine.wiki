@@ -14,6 +14,7 @@
 * dragonresearch2 = http://dragonresearchgroup.org/insight/vncprobe.txt
 * bruteforceblocker = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 * dshield = https://isc.sans.edu/ipsascii.html
+* autoshun = http://www.autoshun.org/files/shunlist.csv
 
 ### AlienVault Inbound Categories
 
