@@ -6,7 +6,20 @@
 * malcode = http://malc0de.com/bl/IP_Blacklist.txt <--- *does not seem to load through the script. User-Agent?*
 * Honeypot = http://www.projecthoneypot.org/list_of_ips.php
 * OpenBL = http://www.openbl.org/lists/base_30days.txt
-* BlocklistDe = http://www.blocklist.de/lists/ssh.txt
+* BlocklistDeSSH = http://www.blocklist.de/lists/ssh.txt
+* BlocklistDeApache = http://www.blocklist.de/lists/apache.txt
+* BlocklistDeAsterisk = http://www.blocklist.de/lists/asterisk.txt
+* BlocklistDeBots = http://www.blocklist.de/lists/bots.txt
+* BlocklistDeCourierImap = http://www.blocklist.de/lists/courierimap.txt
+* BlocklistDeCourierPop = http://www.blocklist.de/lists/courierpop3.txt
+* BlocklistDeEmail = http://www.blocklist.de/lists/email.txt
+* BlocklistDeFtp = http://www.blocklist.de/lists/ftp.txt
+* BlocklistDeImap = http://www.blocklist.de/lists/imap.txt
+* BlocklistDeIrc = http://www.blocklist.de/lists/ircbot.txt
+* BlocklistDePop = http://www.blocklist.de/lists/pop3.txt
+* BlocklistDePostfix = http://www.blocklist.de/lists/postfix.txt
+* BlocklistDeProFtpd = http://www.blocklist.de/lists/proftpd.txt
+* BlocklistDeSip = http://www.blocklist.de/lists/sip.txt
 * MalwareGroup = http://www.malwaregroup.com/ipaddresses
 * CIArmy = http://www.ciarmy.com/list/ci-badguys.txt
 * alienvault = https://reputation.alienvault.com/reputation.generic
@@ -15,6 +28,7 @@
 * bruteforceblocker = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 * dshield = https://isc.sans.edu/ipsascii.html
 * autoshun = http://www.autoshun.org/files/shunlist.csv
+        
 
 ### AlienVault Inbound Categories
 
