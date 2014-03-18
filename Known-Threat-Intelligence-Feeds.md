@@ -27,9 +27,6 @@
 * dragonresearch2 = http://dragonresearchgroup.org/insight/vncprobe.txt
 * bruteforceblocker = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 * dshield = https://isc.sans.edu/ipsascii.html
-* autoshun = http://www.autoshun.org/files/shunlist.csv
-* charleshaley = http://charles.the-haleys.org/ssh_dico_attack_hdeny_format.php/hostsdeny.txt
-* botscout = http://botscout.com/last_caught_cache.htm
 
 ### AlienVault Inbound Categories
 
@@ -48,11 +45,6 @@
 * alienvault = http://reputation.alienvault.com/reputation.data
 * malwaredomainlist2 = http://www.malwaredomainlist.com/updatescsv.php
 * malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
-* nixspam = http://www.dnsbl.manitu.net/download/nixspam-ip.dump.gz
-* nothink_irc = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
-* nothink_ssh = http://www.nothink.org/blacklist/blacklist_ssh_day.txt
-* packetmail = https://www.packetmail.net/iprep.txt
-* projecthoneypot = http://www.projecthoneypot.org/list_of_ips.php?rss=1
 
 ### Domain
 
@@ -65,9 +57,6 @@
 * malcode = http://malc0de.com/rss/ <-- User-Agent issue?
 * malwaredomains2 = http://mirror3.malwaredomains.com/files/malwaredomains.zones
 * malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
-* hphosts = http://hosts-file.net/download/hosts.txt
-* nothink_http = http://www.nothink.org/blacklist/blacklist_malware_http.txt
-* nothink_dns = http://www.nothink.org/blacklist/blacklist_malware_dns.txt <-- includes both domains and IPs
 
 ### Alienvault Outbound Categories
 
@@ -99,3 +88,18 @@
 * malwaredomains4 (IS NOT MALICIOUS) = http://mirror3.malwaredomains.com/files/url_shorteners.txt
 * malekal (URLs) = http://malwaredb.malekal.com/export.php?type=all
 * phishtank (URLs) = http://data.phishtank.com/data/online-valid.json
+* nixspam = http://www.dnsbl.manitu.net/download/nixspam-ip.dump.gz
+* nothink_irc = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
+* nothink_ssh = http://www.nothink.org/blacklist/blacklist_ssh_day.txt
+* packetmail = https://www.packetmail.net/iprep.txt
+* stopforumspam = http://www.stopforumspam.com/downloads/listed_ip_1_all.zip
+* hphosts = http://hosts-file.net/download/hosts.txt
+* nothink_http = http://www.nothink.org/blacklist/blacklist_malware_http.txt
+* nothink_dns = http://www.nothink.org/blacklist/blacklist_malware_dns.txt <-- includes both domains and IPs
+* siteinspector = http://app.webinspector.com/recent_detections
+* autoshun = http://www.autoshun.org/files/shunlist.csv
+* charleshaley = http://charles.the-haleys.org/ssh_dico_attack_hdeny_format.php/hostsdeny.txt
+* botscout = http://botscout.com/last_caught_cache.htm
+* vxvault = http://vxvault.siri-urz.net/ViriList.php?s=1&m=150
+* virbl = http://virbl.org/download/virbl.dnsbl.bit.nl.txt
+* trustedsec = https://www.trustedsec.com/banlist.txt
