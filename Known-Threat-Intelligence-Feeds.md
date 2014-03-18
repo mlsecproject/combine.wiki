@@ -51,6 +51,8 @@
 * nixspam = http://www.dnsbl.manitu.net/download/nixspam-ip.dump.gz
 * nothink_irc = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
 * nothink_ssh = http://www.nothink.org/blacklist/blacklist_ssh_day.txt
+* packetmail = https://www.packetmail.net/iprep.txt
+* projecthoneypot = http://www.projecthoneypot.org/list_of_ips.php?rss=1
 
 ### Domain
 
@@ -96,3 +98,4 @@
 * cleanmx (NEEDS XML PARSING) = http://support.clean-mx.de/clean-mx/xmlviruses.php
 * malwaredomains4 (IS NOT MALICIOUS) = http://mirror3.malwaredomains.com/files/url_shorteners.txt
 * malekal (URLs) = http://malwaredb.malekal.com/export.php?type=all
+* phishtank (URLs) = http://data.phishtank.com/data/online-valid.json
