@@ -3,7 +3,7 @@
 ### IP
 
 * MTCSRI = http://www.mtc.sri.com/live_data/attackers/
-* malcode = http://malc0de.com/bl/IP_Blacklist.txt <--- *does not seem to load through the script. User-Agent?*
+* malcode = http://malc0de.com/rss <--- *does not seem to load through the script. User-Agent?*
 * Honeypot = http://www.projecthoneypot.org/list_of_ips.php
 * OpenBL = http://www.openbl.org/lists/base_30days.txt
 * BlocklistDeSSH = http://www.blocklist.de/lists/ssh.txt
@@ -28,7 +28,8 @@
 * bruteforceblocker = http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 * dshield = https://isc.sans.edu/ipsascii.html
 * autoshun = http://www.autoshun.org/files/shunlist.csv
-        
+* charleshaley = http://charles.the-haleys.org/ssh_dico_attack_hdeny_format.php/hostsdeny.txt
+* botscout = http://botscout.com/last_caught_cache.htm
 
 ### AlienVault Inbound Categories
 
@@ -47,6 +48,9 @@
 * alienvault = http://reputation.alienvault.com/reputation.data
 * malwaredomainlist2 = http://www.malwaredomainlist.com/updatescsv.php
 * malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
+* nixspam = http://www.dnsbl.manitu.net/download/nixspam-ip.dump.gz
+* nothink_irc = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
+* nothink_ssh = http://www.nothink.org/blacklist/blacklist_ssh_day.txt
 
 ### Domain
 
@@ -59,6 +63,9 @@
 * malcode = http://malc0de.com/rss/ <-- User-Agent issue?
 * malwaredomains2 = http://mirror3.malwaredomains.com/files/malwaredomains.zones
 * malwarepatrol = https://lists.malwarepatrol.net/cgi/getfile?receipt=f1385054106&product=8&list=symantec_websecurity
+* hphosts = http://hosts-file.net/download/hosts.txt
+* nothink_http = http://www.nothink.org/blacklist/blacklist_malware_http.txt
+* nothink_dns = http://www.nothink.org/blacklist/blacklist_malware_dns.txt <-- includes both domains and IPs
 
 ### Alienvault Outbound Categories
 
@@ -88,3 +95,4 @@
 
 * cleanmx (NEEDS XML PARSING) = http://support.clean-mx.de/clean-mx/xmlviruses.php
 * malwaredomains4 (IS NOT MALICIOUS) = http://mirror3.malwaredomains.com/files/url_shorteners.txt
+* malekal (URLs) = http://malwaredb.malekal.com/export.php?type=all
