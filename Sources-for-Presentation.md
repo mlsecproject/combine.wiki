@@ -13,3 +13,9 @@
 ## Additional reading:
 * 15 Things Wrong with Today’s Threat Intelligence Reporting - http://www.activeresponse.org/15-things-wrong-with-todays-threat-intelligence-reporting/
 * Reinventing Threat Intelligence - http://resources.infosecinstitute.com/reinventing-threat-intelligence/
+
+## Alienvault analysis from DDSec Blog
+* http://datadrivensecurity.info/blog/posts/2014/Feb/alienvault-longitudinal-study-part-1/
+* http://datadrivensecurity.info/blog/posts/2014/Mar/alienvault-longitudinal-study-part-2/
+* http://datadrivensecurity.info/blog/posts/2014/Apr/alienvault-longitudinal-study-part-3/
+* http://datadrivensecurity.info/blog/posts/2014/Jun/alienvault-longitudinal-study-part-4/
