@@ -39,48 +39,13 @@ These are the Threat Intelligence feeds gathered by Combine in its current versi
 
 * MalwareGroup = http://www.malwaregroup.com/ipaddresses
 * malcode = http://malc0de.com/bl/IP_Blacklist.txt
-* malcode = http://malc0de.com/bl/ZONES
 * zeus = https://zeustracker.abuse.ch/blocklist.php?download=ipblocklist
 * palevotracker = https://palevotracker.abuse.ch/blocklists.php?download=ipblocklist
 * alienvault = http://reputation.alienvault.com/reputation.data
 * feodo = https://feodotracker.abuse.ch/blocklist/?download=ipblocklist
-* sslbl = https://sslbl.abuse.ch/blacklist/sslipblacklist.csv
 * nothink1 = http://www.nothink.org/blacklist/blacklist_malware_dns.txt
 * nothink2 = http://www.nothink.org/blacklist/blacklist_malware_http.txt
 * nothink3 = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
-* ET_Shadowserver_CnC = http://rules.emergingthreats.net/fwrules/emerging-PIX-CC.rules
-* BBN_Banjori_CnC = http://osint.bambenekconsulting.com/feeds/banjori-iplist.txt
-* BBN_Bebloh_CnC = http://osint.bambenekconsulting.com/feeds/bebloh-iplist.txt
-* BBN_CryptoLocker_CnC = http://osint.bambenekconsulting.com/feeds/cryptolocker-iplist.txt
-* BBN_Cryptowall_CnC = http://osint.bambenekconsulting.com/feeds/cryptowall-iplist.txt
-* BBN_Dyre_CnC = http://osint.bambenekconsulting.com/feeds/dyre-iplist.txt
-* BBN_Geodo_CnC = http://osint.bambenekconsulting.com/feeds/geodo-iplist.txt
-* BBN_Hesperbot_CnC = http://osint.bambenekconsulting.com/feeds/hesperbot-iplist.txt
-* BBN_Matsnu_CnC = http://osint.bambenekconsulting.com/feeds/matsnu-iplist.txt
-* BBN_Necurs_CnC = http://osint.bambenekconsulting.com/feeds/necurs-iplist.txt
-* BBN_P2pGOZ_CnC = http://osint.bambenekconsulting.com/feeds/p2pgoz-iplist.txt
-* BBN_PtGOZ_Cnc = http://osint.bambenekconsulting.com/feeds/ptgoz-iplist.txt
-* BBN_Pushdo_CnC = http://osint.bambenekconsulting.com/feeds/pushdo-iplist.txt
-* BBN_Qakbot_CnC = http://osint.bambenekconsulting.com/feeds/qakbot-iplist.txt
-* BBN_Ramnit_CnC = http://osint.bambenekconsulting.com/feeds/ramnit-iplist.txt
-* BBN_Symmi_CnC = http://osint.bambenekconsulting.com/feeds/symmi-iplist.txt
-* BBN_Tinba_CnC = http://osint.bambenekconsulting.com/feeds/tinba-iplist.txt
-* BBN_Banjori_CnC = http://osint.bambenekconsulting.com/feeds/banjori-domlist.txt
-* BBN_Bebloh_CnC = http://osint.bambenekconsulting.com/feeds/bebloh-domlist.txt
-* BBN_CryptoLocker_CnC = http://osint.bambenekconsulting.com/feeds/cryptolocker-domlist.txt
-* BBN_Cryptowall_CnC = http://osint.bambenekconsulting.com/feeds/cryptowall-domlist.txt
-* BBN_Dyre_CnC = http://osint.bambenekconsulting.com/feeds/dyre-domlist.txt
-* BBN_Geodo_CnC = http://osint.bambenekconsulting.com/feeds/geodo-domlist.txt
-* BBN_Hesperbot_CnC = http://osint.bambenekconsulting.com/feeds/hesperbot-domlist.txt
-* BBN_Matsnu_CnC = http://osint.bambenekconsulting.com/feeds/matsnu-domlist.txt
-* BBN_Necurs_CnC = http://osint.bambenekconsulting.com/feeds/necurs-domlist.txt
-* BBN_P2pGOZ_CnC = http://osint.bambenekconsulting.com/feeds/p2pgoz-domlist.txt
-* BBN_PtGOZ_Cnc = http://osint.bambenekconsulting.com/feeds/ptgoz-domlist.txt
-* BBN_Pushdo_CnC = http://osint.bambenekconsulting.com/feeds/pushdo-domlist.txt
-* BBN_Qakbot_CnC = http://osint.bambenekconsulting.com/feeds/qakbot-domlist.txt
-* BBN_Ramnit_CnC = http://osint.bambenekconsulting.com/feeds/ramnit-domlist.txt
-* BBN_Symmi_CnC = http://osint.bambenekconsulting.com/feeds/symmi-domlist.txt
-* BBN_Tinba_CnC = http://osint.bambenekconsulting.com/feeds/tinba-domlist.txt
 
 ### Alienvault - Outbound Categories
 * AlienVault-APT
