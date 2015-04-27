@@ -1,4 +1,6 @@
-## combine-inbound.cfg 
+These are the Threat Intelligence feeds gathered by Combine in its current version (0.1.3). More granular plugin functionality will be made available in the next version (0.2.0).
+
+## inbound_urls.txt 
 
 * Honeypot = http://www.projecthoneypot.org/list_of_ips.php
 * OpenBL = http://www.openbl.org/lists/base_30days.txt
@@ -29,23 +31,22 @@
 * virbl = http://virbl.org/download/virbl.dnsbl.bit.nl.txt
 * botscout = http://botscout.com/last_caught_cache.htm
 
-### AlienVault Inbound Categories
+### AlienVault - Inbound Categories
 * AlienVault-ScanningHost
 * AlienVault-Spamming
 
-## combine-outbound.cfg 
+## outbound_urls.txt 
 
 * MalwareGroup = http://www.malwaregroup.com/ipaddresses
 * malcode = http://malc0de.com/bl/IP_Blacklist.txt
 * zeus = https://zeustracker.abuse.ch/blocklist.php?download=ipblocklist
-* spyeye = https://spyeyetracker.abuse.ch/blocklist.php?download=ipblocklist
 * palevotracker = https://palevotracker.abuse.ch/blocklists.php?download=ipblocklist
 * alienvault = http://reputation.alienvault.com/reputation.data
 * nothink1 = http://www.nothink.org/blacklist/blacklist_malware_dns.txt
 * nothink2 = http://www.nothink.org/blacklist/blacklist_malware_http.txt
 * nothink3 = http://www.nothink.org/blacklist/blacklist_malware_irc.txt
-### Alienvault Outbound Categories
 
+### Alienvault - Outbound Categories
 * AlienVault-APT
 * AlienVault-C&C
 * AlienVault-MalwareHost
